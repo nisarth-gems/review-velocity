@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://review-velocity.pages.dev/sitemap.xml
